@@ -2,8 +2,7 @@ cff-version: 1.2.0
 title: Mobile Stroke Unit placement — optimization models
 message: >-
   For the coverage models, cite the article under preferred-citation. For BRAIN,
-  cite the unpublished manuscript under references, which is under journal
-  submission.
+  cite the published article under references.
 type: software
 authors:
   - family-names: Markhorst
@@ -50,7 +49,7 @@ preferred-citation:
   publisher:
     name: SAGE Publications
 references:
-  - type: unpublished
+  - type: article
     title: >-
       Time is BRAIN: Joint Optimization of Mobile Stroke Unit Deployment and
       Dispatch to Maximize Patient Health Outcomes
@@ -64,4 +63,8 @@ references:
         given-names: Maren R.
       - family-names: Larsen
         given-names: Karianne
-    notes: Unpublished manuscript; under journal submission.
+    journal: Frontiers in Neurology
+    year: 2026
+    volume: 17
+    doi: 10.3389/fneur.2026.2042741
+    notes: Article 2042741.
