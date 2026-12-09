@@ -15,10 +15,10 @@ no study data.
 
 [`brain/brain.py`](brain/brain.py) jointly optimizes one MSU's base and maximum
 dispatch driving time, accounting for vehicle unavailability. It accompanies
-*Time is BRAIN: Joint Optimization of Mobile Stroke Unit Deployment and Dispatch
-to Maximize Patient Health Outcomes* by Berend Markhorst, Caroline Jagtenberg,
-Maren R. Hov and Karianne Larsen — **unpublished manuscript, under journal
-submission**. Please cite this manuscript when using BRAIN; see `CITATION.cff`.
+[*Time is BRAIN: Joint Optimization of Mobile Stroke Unit Deployment and Dispatch
+to Maximize Patient Health Outcomes*](https://doi.org/10.3389/fneur.2026.2042741) by Berend Markhorst, Caroline Jagtenberg,
+Maren R. Hov and Karianne Larsen (*Frontiers in Neurology*, 17:2042741, 2026).
+Please cite this article when using BRAIN; see `CITATION.cff`.
 After installation below, run `jupyter notebook brain/example.ipynb` for a tiny,
 fully synthetic example. BRAIN needs only NumPy and pandas, with no solver.
 Run its checks with `python -m unittest discover -s brain -p "test_*.py"`.
